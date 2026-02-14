@@ -27,10 +27,18 @@ CSL7110_Assignment1/
 ├── D184MB/                       # Book dataset for Spark (Q11, Q12)
 │   └── *.txt
 │
+├── assignment_data.z01            # Compressed: PDF, Word, 200.txt, D184MB (Part 1)
+├── assignment_data.zip            # Compressed: PDF, Word, 200.txt, D184MB (Part 2)
 ├── 200.txt                       # Sample input file for Hadoop
 ├── M24AID008_CSL7110_Assignment1.docx
 ├── M24AID008_CSL7110_Assignment1.pdf
 └── README.md
+```
+
+**To extract the compressed data** (PDF, Word doc, 200.txt, D184MB dataset):
+```bash
+# Ensure assignment_data.z01 and assignment_data.zip are in the same folder, then:
+unzip assignment_data.zip
 ```
 
 ---
@@ -96,8 +104,7 @@ All outputs and explanations are included in the final report.
 ## Notes
 
 - All screenshots and theoretical explanations are present in the PDF submission.
-- Q11 and Q12 use the `D184MB/` dataset. Place the dataset in the project root before running.
-- **PDF, Word document, 200.txt, and D184MB/** are kept locally (exceed GitHub free storage). Available upon request or via course submission.
+- Q11 and Q12 use the `D184MB/` dataset. Extract from `assignment_data.zip` (see above) or place in project root before running.
 
 ---
 

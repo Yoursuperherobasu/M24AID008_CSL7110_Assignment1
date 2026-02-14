@@ -1,6 +1,6 @@
 ~$*
 
-# Large files (exceed GitHub LFS free tier - keep locally)
+# Large files - included in assignment_data.zip (compressed)
 *.docx
 *.pdf
 200.txt
@@ -19,6 +19,8 @@ env/
 *.csv
 *.parquet
 *.zip
+!assignment_data.z01
+!assignment_data.zip
 *.tar.gz
 *.gz
 
