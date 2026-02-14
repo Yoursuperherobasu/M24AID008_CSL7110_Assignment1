@@ -1,48 +1,113 @@
-# CSL7110 Assignment 1
+CSL7110 – Assignment 1
 
-Roll Number: M24AID008  
-Name: Basu Singh  
+Name: Basu Singh
+Roll No: M24AID008
+Course: CSL7110 – Big Data Analytics
 
----
+Repository Structure
+CSL7110_Assignment1/
+│
+├── src/                     # Hadoop MapReduce Java programs
+│   ├── WordCount.java
+│   ├── WordCountFiltered.java
+│   ├── Q5_WordCountClean.java
+│   ├── Q6_WordCountReduceOnly.java
+│   └── Q9_WordCountTime.java
+│
+├── spark/                   # PySpark Programs
+│   ├── Q11_TFIDF_Similarity.py
+│   └── Q12_Author_Influence.py
+│
+├── 200.txt                  # Sample input file
+│
+├── M24AID008_CSL7110_Assignment1.docx
+├── M24AID008_CSL7110_Assignment1.pdf
+└── README.md
 
-## Q1 – Hadoop Setup
-Hadoop was installed and configured successfully.
-Java version used: OpenJDK 17
+Assignment Overview
 
----
+This assignment covers practical implementation of:
 
-## Q2 – HDFS Operations
-Created input directory.
-Uploaded test file.
-Verified using hdfs dfs -ls and hdfs dfs -cat.
+Hadoop MapReduce (WordCount variations)
 
----
+Custom filtering and reducer logic
 
-## Q3 – Apache Spark Setup
-Apache Spark 4.1.1 installed successfully.
-Verified using spark-shell --version.
+Performance comparison
 
----
+Spark DataFrame operations
 
-## Q4 – MapReduce WordCount
-Implemented WordCount using:
-- Mapper<Object, Text, Text, IntWritable>
-- Reducer<Text, IntWritable, Text, IntWritable>
+TF-IDF feature extraction
 
-Successfully compiled and executed.
-Output verified using:
+Cosine similarity between documents
 
-hdfs dfs -cat /output_q4/part-r-00000
+Author influence analysis using Spark
 
----
+Hadoop (MapReduce) Implementation
 
-## Project Structure
+The src/ folder contains Java programs implementing:
 
-src/
-  WordCount.java
-  WordCountFiltered.java
+Basic WordCount
 
-screenshots/
-  (execution proof)
+Filtered WordCount
 
+Mapper + Reducer customization
 
+Reduce-only logic
+
+Execution time measurement
+
+Each program was compiled and executed using Hadoop, and screenshots are included in the assignment report.
+
+Spark Implementation
+
+The spark/ folder contains:
+
+Q11 – TF-IDF & Document Similarity
+
+Tokenization and stop-word removal
+
+TF-IDF feature generation
+
+Vector normalization
+
+Cosine similarity calculation between books
+
+Q12 – Author Influence Analysis
+
+Extraction of metadata (author and release year)
+
+DataFrame joins
+
+Aggregation and sorting
+
+Display of top influential authors
+
+All outputs and explanations are included in the final report.
+
+Technologies Used
+
+Hadoop MapReduce (Java)
+
+Apache Spark (PySpark)
+
+Spark MLlib
+
+VS Code
+
+Git & GitHub
+
+Notes
+
+All screenshots and theoretical explanations are present in the PDF submission.
+
+Submission Files
+
+Source Code
+
+Spark Scripts
+
+Final Report (PDF)
+
+ Supporting Word Document
+
+If needed, the programs can be executed by placing the dataset in the appropriate directory and running through Hadoop or Spark locally.

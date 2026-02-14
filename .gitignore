@@ -1,5 +1,6 @@
 *.docx
 *.pdf
+~$*
 
 # Python
 __pycache__/
@@ -15,6 +16,7 @@ env/
 *.parquet
 *.zip
 200.txt
+D184MB/
 *.tar.gz
 *.gz
 
