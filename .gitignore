@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Data Files
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+*.gz
+
+# Jupyter
+*.ipynb_checkpoints
+
+# Mac
+.DS_Store
+
+# Spark output
+output/
+
