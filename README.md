@@ -6,6 +6,18 @@
 
 ---
 
+## Where to Find
+
+| What | Location |
+|------|----------|
+| **Source Code (Hadoop)** | `src/` – Java MapReduce programs |
+| **Source Code (Spark)** | `spark/` – PySpark scripts (Q11, Q12) |
+| **PDF Report (with screenshots)** | Inside `assignment_data.zip` → extract to get `M24AID008_CSL7110_Assignment1.pdf` |
+| **Word Document** | Inside `assignment_data.zip` → extract to get `M24AID008_CSL7110_Assignment1.docx` |
+| **Dataset (D184MB)** | Inside `assignment_data.zip` → extract to get `D184MB/` folder |
+
+---
+
 ## Repository Structure
 
 ```
@@ -103,7 +115,7 @@ All outputs and explanations are included in the final report.
 
 ## Notes
 
-- All screenshots and theoretical explanations are present in the PDF submission.
+- **Screenshots & report:** All execution screenshots and theoretical explanations are in **`M24AID008_CSL7110_Assignment1.pdf`** (extract from `assignment_data.zip`).
 - Q11 and Q12 use the `D184MB/` dataset. Extract from `assignment_data.zip` (see above) or place in project root before running.
 
 ---
