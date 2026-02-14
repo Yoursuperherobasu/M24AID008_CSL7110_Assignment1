@@ -1,6 +1,10 @@
+~$*
+
+# Large files (exceed GitHub LFS free tier - keep locally)
 *.docx
 *.pdf
-~$*
+200.txt
+D184MB/
 
 # Python
 __pycache__/
@@ -15,8 +19,6 @@ env/
 *.csv
 *.parquet
 *.zip
-200.txt
-D184MB/
 *.tar.gz
 *.gz
 
